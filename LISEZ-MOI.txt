@@ -1,0 +1,20 @@
+BOUCHERIE GESTION — VERSION 0.26
+
+Identité de l’application
+Conçue par Seriba Sacko, propriétaire de Mani Volailles.
+
+CONTENU
+- index.html : application web installable (PWA)
+- manifest.webmanifest : nom et icônes de l’application
+- sw.js : cache de l’application pour l’ouverture hors connexion après le premier chargement
+- icônes Android et iPhone
+
+INSTALLATION DE TEST
+1. Décompresser ce dossier.
+2. Publier le contenu du dossier sur GitHub Pages, à la place des fichiers web actuels, après avoir effectué une sauvegarde des données sur chaque téléphone.
+3. Android : ouvrir le site dans Chrome, menu ⋮, puis « Installer l’application » ou « Ajouter à l’écran d’accueil ».
+4. iPhone : ouvrir le site dans Safari, bouton Partager, puis « Sur l’écran d’accueil ».
+5. Ouvrir l’application une première fois avec Internet afin de mettre les fichiers en cache.
+
+IMPORTANT
+Cette version conserve les clés de stockage local de la version précédente et ajoute une identité visuelle. Elle n'est pas une application Android APK ou un paquet iOS App Store. La synchronisation Wi-Fi automatique entre téléphones n'est pas encore implémentée. Garder une sauvegarde avant toute mise à jour.
