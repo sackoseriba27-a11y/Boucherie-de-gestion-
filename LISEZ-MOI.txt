@@ -1,20 +1,23 @@
-BOUCHERIE GESTION — VERSION 0.26
-
-Identité de l’application
+BOUCHERIE GESTION — VERSION 0.27 AVEC NOUVELLE ICÔNE
 Conçue par Seriba Sacko, propriétaire de Mani Volailles.
 
-CONTENU
-- index.html : application web installable (PWA)
-- manifest.webmanifest : nom et icônes de l’application
-- sw.js : cache de l’application pour l’ouverture hors connexion après le premier chargement
-- icônes Android et iPhone
+CONTENU DU DOSSIER
+- index.html : application V0.27
+- manifest.webmanifest : nom et icônes de l'application
+- icon-192.png et icon-512.png : icônes Android/PWA
+- apple-touch-icon.png : icône pour iPhone/iPad
+- sw.js : cache hors ligne de l'application
 
-INSTALLATION DE TEST
-1. Décompresser ce dossier.
-2. Publier le contenu du dossier sur GitHub Pages, à la place des fichiers web actuels, après avoir effectué une sauvegarde des données sur chaque téléphone.
-3. Android : ouvrir le site dans Chrome, menu ⋮, puis « Installer l’application » ou « Ajouter à l’écran d’accueil ».
-4. iPhone : ouvrir le site dans Safari, bouton Partager, puis « Sur l’écran d’accueil ».
-5. Ouvrir l’application une première fois avec Internet afin de mettre les fichiers en cache.
+MISE À JOUR SUR GITHUB PAGES
+1. Avant toute modification, faites une sauvegarde des données sur CHAQUE téléphone depuis l'application.
+2. Décompressez ce ZIP.
+3. Dans le dépôt GitHub, ouvrez le dossier racine (là où se trouve actuellement index.html).
+4. Remplacez index.html, manifest.webmanifest et sw.js par les fichiers de ce dossier.
+5. Ajoutez les trois images PNG à la racine : icon-192.png, icon-512.png et apple-touch-icon.png.
+6. Ne supprimez pas les autres fichiers du dépôt. Validez (Commit changes) et attendez la publication GitHub Pages.
+7. Ouvrez le site sur les téléphones et actualisez. Si l'ancienne icône reste, retirez le raccourci de l'écran d'accueil puis ajoutez de nouveau l'application à l'écran d'accueil.
 
 IMPORTANT
-Cette version conserve les clés de stockage local de la version précédente et ajoute une identité visuelle. Elle n'est pas une application Android APK ou un paquet iOS App Store. La synchronisation Wi-Fi automatique entre téléphones n'est pas encore implémentée. Garder une sauvegarde avant toute mise à jour.
+- Gardez une sauvegarde avant la mise à jour. Ne videz pas les données du navigateur et ne désinstallez pas l'application avant d'avoir vérifié les sauvegardes.
+- La synchronisation Abatteur/Revendeur reste un échange manuel de codes par SMS/WhatsApp ; cette version n'ajoute pas de synchronisation automatique en arrière-plan.
+- Pour envoyer une facture PDF : utilisez l'impression du navigateur puis choisissez « Enregistrer au format PDF ». Vous pouvez ensuite partager le fichier PDF depuis les téléchargements.
